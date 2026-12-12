@@ -1,0 +1,18 @@
+:root { --bg: #f6f7f9; --card: #ffffff; --text: #1d2330; --dim: #5b6475; --accent: #e09a1a; --line: #e3e6ec; }
+@media (prefers-color-scheme: dark) { :root { --bg: #12151c; --card: #1b202b; --text: #e9edf5; --dim: #9aa4b6; --accent: #ffc233; --line: #2a3140; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 780px; margin: 0 auto; padding: 24px 16px 48px; }
+header { text-align: center; padding: 28px 16px 8px; }
+header .logo { font-size: 34px; font-weight: 900; color: var(--accent); letter-spacing: .5px; }
+header .alt { color: var(--dim); }
+nav.dil { text-align: center; margin: 8px 0 20px; }
+nav.dil a { margin: 0 8px; color: var(--accent); text-decoration: none; font-weight: 600; }
+.kart { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; margin: 14px 0; }
+h1 { font-size: 26px; margin: 8px 0 4px; }
+h2 { font-size: 19px; margin: 22px 0 6px; }
+p, li { color: var(--text); }
+.kucuk { color: var(--dim); font-size: 14px; }
+a { color: var(--accent); }
+ul { padding-left: 22px; }
+footer { text-align: center; color: var(--dim); font-size: 14px; margin-top: 30px; }
